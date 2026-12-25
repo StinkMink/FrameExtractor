@@ -1,0 +1,4 @@
+requests
+opencv-python
+pillow
+tkinterdnd2   # optional: drag and drop
