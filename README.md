@@ -1,4 +1,4 @@
-# RedGifs Frame Extractor
+# Frame Extractor
 
 A Windows desktop app for turning a video clip into a clean set of still images, with optional
 auto-captioning, so they can be used as training data (for example for a LoRA).
