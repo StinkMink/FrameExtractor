@@ -27,6 +27,7 @@ LM Studio.
 - Captions that learn from your corrections, per-image notes, context frames and saved prompt presets
 - Source tracking, delete-from-app (to a `_trash` folder), a dataset panel and an HTML report
 - Drag and drop of links, videos and folders (optional)
+- May or may not work with other video services. If there is one you want support for, post an Issue and let me now.
 
 ## Two interface versions
 
